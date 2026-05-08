@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>传感器技术 - 课程学习网</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif}
+        body{background:#f6f8fb;color:#333;line-height:1.7}
+        header{background:#165DFF;color:#fff;padding:14px 0;position:sticky;top:0;z-index:99}
+        .container{width:92%;max-width:1100px;margin:0 auto}
+        .nav{display:flex;justify-content:space-between;align-items:center}
+        .logo{font-size:19px;font-weight:bold}
+        .nav ul{display:flex;list-style:none;gap:22px}
+        .nav a{color:#fff;text-decoration:none;font-size:15px}
+        .nav a:hover{color:#cce5ff}
+        
+        .hero{background:linear-gradient(#165DFFee,#165DFFdd),url(https://img.icons8.com/clouds/1000/sensor-chip.png);background-size:cover;background-position:center;color:#fff;text-align:center;padding:80px 0}
+        .hero h1{font-size:34px;margin-bottom:12px}
+        .hero p{font-size:17px;max-width:700px;margin:0 auto}
+        
+        section{padding:50px 0}
+        .title{text-align:center;font-size:26px;color:#165DFF;margin-bottom:30px;position:relative}
+        .title::after{content:"";width:70px;height:3px;background:#165DFF;display:block;margin:8px auto}
+        
+        .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-top:20px}
+        .card{background:#fff;border-radius:10px;padding:24px;box-shadow:0 2px 12px rgba(0,0,0,0.05);transition:0.3s}
+        .card:hover{transform:translateY(-4px)}
+        .card h3{color:#165DFF;margin-bottom:10px}
+        
+        .white{background:#fff}
+        
+        footer{background:#165DFF;color:#fff;text-align:center;padding:25px 0;margin-top:30px}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="nav">
+            <div class="logo">📡 传感器技术</div>
+            <ul>
+                <li><a href="#intro">课程介绍</a></li>
+                <li><a href="#type">传感器分类</a></li>
+                <li><a href="#principle">工作原理</a></li>
+                <li><a href="#app">应用案例</a></li>
+                <li><a href="#study">学习资源</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<div class="hero">
+    <div class="container">
+        <h1>传感器技术 专业课程</h1>
+        <p>感知物理世界 → 转换电信号 → 支撑智能系统<br>物联网、自动化、智能设备的核心基础</p>
+    </div>
+</div>
+
+<section id="intro">
+    <div class="container">
+        <h2 class="title">课程介绍</h2>
+        <div class="card">
+            <p>《传感器技术》是电子信息、自动化、物联网、测控等专业核心课程，研究如何将温度、压力、光、磁、气体、位移等物理量转换为电信号。</p><br>
+            <h3>学习目标：</h3>
+            <ul style="margin-left:20px;margin-top:8px">
+                <li>掌握常用传感器原理与特性</li>
+                <li>学会信号调理与接口电路</li>
+                <li>具备工程选型与实验测试能力</li>
+                <li>了解智能传感器与前沿发展</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="type" class="white">
+    <div class="container">
+        <h2 class="title">传感器分类</h2>
+        <div class="cards">
+            <div class="card"><h3>📏 物理传感器</h3><p>温度、湿度、压力、位移、速度、光、磁、加速度等。</p></div>
+            <div class="card"><h3>🧪 化学传感器</h3><p>气体、pH值、离子浓度、湿度、可燃/有毒气体等。</p></div>
+            <div class="card"><h3>🧬 生物传感器</h3><p>酶、抗体、DNA、细胞、微生物检测，用于医疗、食品。</p></div>
+            <div class="card"><h3>🔌 输出信号类型</h3><p>模拟传感器、数字传感器、开关传感器。</p></div>
+            <div class="card"><h3>🤖 智能传感器</h3><p>带微处理器，可校准、通信、数据处理。</p></div>
+            <div class="card"><h3>📡 无线传感器</h3><p>集成WiFi、蓝牙、LoRa，适用于物联网远程监测。</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="principle">
+    <div class="container">
+        <h2 class="title">核心工作原理</h2>
+        <div class="cards">
+            <div class="card"><h3>热电效应</h3><p>温差→电动势，用于温度传感器。</p></div>
+            <div class="card"><h3>压电效应</h3><p>受力→电荷，用于压力、振动检测。</p></div>
+            <div class="card"><h3>光电效应</h3><p>光→电信号，用于光电开关、光敏检测。</p></div>
+            <div class="card"><h3>磁电效应</h3><p>磁场→电压，用于转速、位置检测。</p></div>
+            <div class="card"><h3>电阻应变效应</h3><p>形变→电阻变化，用于称重、压力。</p></div>
+            <div class="card"><h3>电容效应</h3><p>间距/面积变化→电容改变，高精度位移。</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="app" class="white">
+    <div class="container">
+        <h2 class="title">典型应用案例</h2>
+        <div class="cards">
+            <div class="card"><h3>🏭 工业自动化</h3><p>温度、压力、位移传感器用于流水线、机床、锅炉监测。</p></div>
+            <div class="card"><h3>📱 消费电子</h3><p>陀螺仪、加速度计、指纹传感器用于手机、手环。</p></div>
+            <div class="card"><h3>🏠 智能家居</h3><p>人体红外、温湿度、烟雾、门窗磁传感器。</p></div>
+            <div class="card"><h3>🚗 汽车电子</h3><p>胎压、车速、氧传感器、碰撞检测。</p></div>
+            <div class="card"><h3>🏥 医疗健康</h3><p>心率、血氧、血糖、体温监测。</p></div>
+            <div class="card"><h3>🌍 环境监测</h3><p>气象、水质、PM2.5、噪声传感器。</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="study">
+    <div class="container">
+        <h2 class="title">学习资源</h2>
+        <div class="cards">
+            <div class="card"><h3>📚 推荐教材</h3><p>• 传感器原理及应用<br>• 现代传感器技术<br>• 智能传感器系统</p></div>
+            <div class="card"><h3>🔬 基础实验</h3><p>• DS18B20温度实验<br>• 压力信号调理实验<br>• 光电转速实验<br>• 单片机采集实验</p></div>
+            <div class="card"><h3>🌐 在线学习</h3><p>• 中国大学MOOC<br>• TI/ST芯片手册<br>• 物联网传感器教程</p></div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>传感器技术课程网页 © 可直接用于课程作业/展示</p>
+    </div>
+</footer>
+
+</body>
+</html>
